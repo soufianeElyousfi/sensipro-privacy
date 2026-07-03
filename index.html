@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy — Sensi Pro</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            background: #04040F;
+            color: #C9D1D9;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            font-size: 15px;
+            line-height: 1.7;
+            padding: 40px 20px;
+        }
+        .container {
+            max-width: 760px;
+            margin: 0 auto;
+            background: #0A0A1E;
+            border: 1px solid #1E1E50;
+            border-radius: 16px;
+            padding: 40px;
+        }
+        .logo {
+            text-align: center;
+            margin-bottom: 32px;
+        }
+        .logo h1 {
+            font-size: 26px;
+            font-weight: 800;
+            letter-spacing: 1px;
+        }
+        .logo h1 span { color: #FF2D78; }
+        .logo p { color: #8B949E; font-size: 13px; margin-top: 4px; }
+        .badge {
+            display: inline-block;
+            background: #0F0F28;
+            border: 1px solid #1E1E50;
+            color: #00FFE0;
+            font-size: 11px;
+            padding: 4px 12px;
+            border-radius: 20px;
+            margin-top: 8px;
+            letter-spacing: 0.5px;
+        }
+        h2 {
+            color: #00FFE0;
+            font-size: 15px;
+            font-weight: 700;
+            letter-spacing: 0.8px;
+            margin: 32px 0 10px;
+            padding-bottom: 6px;
+            border-bottom: 1px solid #1E1E50;
+        }
+        p { margin-bottom: 12px; }
+        ul {
+            padding-left: 20px;
+            margin-bottom: 12px;
+        }
+        ul li { margin-bottom: 8px; }
+        .highlight {
+            background: #0F0F28;
+            border-left: 3px solid #00FFE0;
+            padding: 14px 18px;
+            border-radius: 0 8px 8px 0;
+            margin: 16px 0;
+            color: #FFFFFF;
+            font-size: 14px;
+        }
+        .warning {
+            background: #0F0F28;
+            border-left: 3px solid #FF2D78;
+            padding: 14px 18px;
+            border-radius: 0 8px 8px 0;
+            margin: 16px 0;
+            font-size: 13px;
+        }
+        .spec-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+            margin: 16px 0;
+        }
+        .spec-item {
+            background: #0F0F28;
+            border: 1px solid #1E1E50;
+            border-radius: 8px;
+            padding: 12px 14px;
+        }
+        .spec-item .label { color: #8B949E; font-size: 11px; letter-spacing: 0.5px; }
+        .spec-item .value { color: #00FFE0; font-size: 13px; font-weight: 600; margin-top: 4px; }
+        .spec-item .reason { color: #C9D1D9; font-size: 12px; margin-top: 4px; }
+        a { color: #00FFE0; text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            color: #8B949E;
+            font-size: 12px;
+        }
+        @media (max-width: 500px) {
+            .container { padding: 24px 16px; }
+            .spec-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+
+    <div class="logo">
+        <h1>Sensi <span>Pro</span></h1>
+        <p>Aim Optimizer — com.sensipro.aimoptimizer</p>
+        <span class="badge">PRIVACY POLICY</span>
+    </div>
+
+    <div class="highlight">
+        Sensi Pro does not collect, store, or transmit any personal data to external servers.
+        All processing happens exclusively on your device.
+    </div>
+
+    <h2>1. INFORMATION WE COLLECT</h2>
+    <p>Sensi Pro reads the following device information <strong>locally only</strong>:</p>
+    <ul>
+        <li>Device model and manufacturer</li>
+        <li>Android version and SDK level</li>
+        <li>RAM and available memory</li>
+        <li>CPU cores count</li>
+        <li>Screen resolution and pixel density (DPI)</li>
+        <li>Display refresh rate (Hz)</li>
+        <li>Internal storage capacity</li>
+        <li>Battery level</li>
+    </ul>
+    <p>None of this information is sent to any server, stored in a database, or shared with third parties.</p>
+
+    <h2>2. WHY WE READ DEVICE INFORMATION</h2>
+    <p>We access device hardware specifications for one purpose only: to calculate the most accurate and optimized sensitivity settings for your specific device.</p>
+
+    <div class="spec-grid">
+        <div class="spec-item">
+            <div class="label">RAM</div>
+            <div class="reason">Calibrate smooth sensitivity curves without lag</div>
+        </div>
+        <div class="spec-item">
+            <div class="label">CPU CORES</div>
+            <div class="reason">Adjust sensitivity responsiveness to your processor</div>
+        </div>
+        <div class="spec-item">
+            <div class="label">RESOLUTION &amp; DPI</div>
+            <div class="reason">Scale values to your exact screen pixel density</div>
+        </div>
+        <div class="spec-item">
+            <div class="label">REFRESH RATE (Hz)</div>
+            <div class="reason">Adapt output for 60Hz / 90Hz / 120Hz displays</div>
+        </div>
+        <div class="spec-item">
+            <div class="label">STORAGE</div>
+            <div class="reason">Detect device tier for further optimization</div>
+        </div>
+        <div class="spec-item">
+            <div class="label">BATTERY</div>
+            <div class="reason">Real-time display indicator only</div>
+        </div>
+    </div>
+
+    <h2>3. INTERNET PERMISSION</h2>
+    <p>The app uses the INTERNET permission exclusively for:</p>
+    <ul>
+        <li><strong>Firebase Remote Config</strong> — to receive app configuration updates without requiring a new app release.</li>
+    </ul>
+    <p>No personal data, device identifiers, or usage statistics are transmitted through this connection.</p>
+
+    <h2>4. THIRD-PARTY SERVICES</h2>
+    <p>Sensi Pro integrates the following third-party service:</p>
+    <ul>
+        <li><strong>Firebase Remote Config</strong> (Google LLC) — used for remote app configuration only. Subject to <a href="https://policies.google.com/privacy" target="_blank">Google Privacy Policy</a>.</li>
+    </ul>
+    <p>No advertising SDKs, analytics trackers, or data collection libraries are integrated.</p>
+
+    <h2>5. DATA RETENTION</h2>
+    <p>Sensi Pro does not retain any user data. No data is stored locally beyond the current session, and no data is stored on any remote server.</p>
+
+    <h2>6. CHILDREN'S PRIVACY</h2>
+    <p>This application does not knowingly collect information from children under the age of 13. If you believe your child has provided personal information through this app, please contact us immediately.</p>
+
+    <h2>7. CHANGES TO THIS POLICY</h2>
+    <p>We may update this Privacy Policy from time to time. Any changes will be reflected on this page with an updated date. Continued use of the app after changes constitutes acceptance of the new policy.</p>
+
+    <h2>8. CONTACT</h2>
+    <p>If you have any questions about this Privacy Policy, please contact us:</p>
+    <p><a href="mailto:sensipro.support@gmail.com">sensipro.support@gmail.com</a></p>
+
+    <div class="warning">
+        Disclaimer: Sensi Pro is a training utility and settings guide only. It does NOT modify game files, inject code, or interact with any game application. It is not a hack or cheat tool. "Free Fire" and "PUBG Mobile" are trademarks of their respective owners. This app is not affiliated with, endorsed, or sponsored by Garena or Krafton.
+    </div>
+
+    <footer>
+        <p>Last updated: July 2026</p>
+        <p style="margin-top:6px;">Sensi Pro — Aim Optimizer &nbsp;|&nbsp; com.sensipro.aimoptimizer</p>
+    </footer>
+
+</div>
+</body>
+</html>
